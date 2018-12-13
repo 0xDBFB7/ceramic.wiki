@@ -1,1 +1,1 @@
-Welcome to the ceramic wiki!
+Ceramics are pretty cool, and so I wanted to try my hand at making some. 
